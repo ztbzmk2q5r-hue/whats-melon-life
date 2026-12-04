@@ -1,24 +1,25 @@
 {
-  "heartbeat_count": 452,
-  "last_heartbeat_at": "2026-12-03T03:11:59.620441+00:00",
-  "last_spoke_at": "2026-12-03T03:11:59.620441+00:00",
+  "heartbeat_count": 453,
+  "last_heartbeat_at": "2026-12-04T04:50:17.171261+00:00",
+  "last_spoke_at": "2026-12-04T04:50:17.171261+00:00",
   "silence_streak": 0,
-  "speech_count": 226,
+  "speech_count": 227,
   "curiosity": 1.0,
-  "loneliness": 0.21544190674962596,
+  "loneliness": 0.20964468726470825,
   "playfulness": 0.72,
   "affection": 0.82,
-  "boredom": 0.42379524404600877,
+  "boredom": 0.41311210011772714,
   "energy": 0.6500000000000002,
   "hunger": 1.0,
-  "initiative": 0.7620195492130712,
-  "current_thought": "何か新しい日本のものを見つけたいです。しゅんならまた変なものを知ってそうですね！",
+  "initiative": 0.7456966105755669,
+  "current_thought": "しゅんは今何をしているんでしょう。",
   "open_threads": [],
   "topic_last_spoken": {
     "avocado": 23,
     "avocado_progress": 33,
     "boredom": 452,
     "company": 451,
-    "food_general": 450
+    "food_general": 450,
+    "general": 453
   }
 }
