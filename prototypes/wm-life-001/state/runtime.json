@@ -1,17 +1,17 @@
 {
-  "heartbeat_count": 488,
-  "last_heartbeat_at": "2026-12-20T00:06:09.459280+00:00",
-  "last_spoke_at": "2026-12-19T19:20:07.701289+00:00",
-  "silence_streak": 1,
-  "speech_count": 253,
+  "heartbeat_count": 489,
+  "last_heartbeat_at": "2026-12-20T05:42:06.053251+00:00",
+  "last_spoke_at": "2026-12-20T05:42:06.053251+00:00",
+  "silence_streak": 0,
+  "speech_count": 254,
   "curiosity": 1.0,
-  "loneliness": 0.2844542964134477,
+  "loneliness": 0.25098943138282254,
   "playfulness": 0.72,
   "affection": 0.82,
-  "boredom": 0.5284314014869023,
+  "boredom": 0.4792259910420932,
   "energy": 0.6500000000000002,
   "hunger": 1.0,
-  "initiative": 0.7047745708896874,
+  "initiative": 0.7330497929878956,
   "current_thought": "今日はまだ知らない食べ物のことを、しゅんに聞いてみたいですね！",
   "open_threads": [],
   "topic_last_spoken": {
@@ -19,7 +19,7 @@
     "avocado_progress": 33,
     "boredom": 487,
     "company": 485,
-    "food_general": 484,
+    "food_general": 489,
     "general": 473
   }
 }
